@@ -29,7 +29,7 @@ const portfolioData = {
   stats: {
     gpa: "3.84",
     experienceYears: 2,
-    certificatesCount: 6,
+    certificatesCount: 9,
     learningReadiness: 100
   },
 
